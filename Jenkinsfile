@@ -3,7 +3,7 @@ pipeline {
 
   environment {
     IMAGE_NAME = "new-devops"
-    IMAGE_TAG = "1.3"
+    IMAGE_TAG = "1.4"
     CONTAINER_NAME = "new-devops-jenkins"
   }
 
