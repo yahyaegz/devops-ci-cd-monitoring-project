@@ -4,7 +4,7 @@
   become: yes
 
   vars:
-    image_name: "new-devops:1.1"
+    image_name: "new-devops:1.2"
     container_name: "new-devops"
 
   tasks:
