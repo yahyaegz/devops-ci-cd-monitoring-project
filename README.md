@@ -258,17 +258,6 @@ create docker nginx ansible devops app
 - How Prometheus and Grafana provide monitoring
 - How Git branches and commits support DevOps workflows
 
-## Screenshots to Add
-
-Recommended screenshots for the GitHub repository:
-
-- Application running in browser
-- Jenkins successful pipeline build
-- Prometheus targets page showing services UP
-- Grafana dashboard
-- `docker ps` output
-- Git commit history
-
 ## Future Improvements
 
 - Push Docker images to Docker Hub
