@@ -1,0 +1,16 @@
+---
+- name: Deploy new-devops app locally
+  hosts: prod
+  become: yes
+
+  vars:
+    image_name: "new-devops:1.1"
+    container_name: "new-devops"
+
+  tasks:
+    - name: Remove old app container if it exists
+      command: docker rm -f {{ container_name }}
+      ignore_errors: yes
+
+    - name: Run new app container
+      command: docker run -d --name {{ container_name }} -p 8080:80 {{ image_name }}
